@@ -1,8 +1,8 @@
 [package]
 name = "proxy-client"
-version = "0.1.0"
+version = "0.0.1"
 description = "A high-performance proxy tester with beautiful UI"
-authors = ["you"]
+authors = [""]
 edition = "2021"
 
 [lib]
